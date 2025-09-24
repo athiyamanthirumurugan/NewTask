@@ -1,0 +1,56 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
+
+# User settings
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# CocoaPods
+Pods/
+*.xcworkspace/xcshareddata/
+
+# Build
+build/
+DerivedData/
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*.log
+*.bak
+
+# Test Files
+test_*.py
+*_test.py
+verify_*.py
+dummy_*.png
+*_dummy.*
+test_*.png
+*_test.png
+
+# Documentation drafts
+*_DRAFT.md
+*_TEMP.md
